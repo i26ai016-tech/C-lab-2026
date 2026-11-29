@@ -9,4 +9,8 @@ printf("enter the time value ");
 scanf("%f",&time);
 simple_interest=principal*rate*time/100;
 printf("%f",simple_interest);
+
+
+
+
 }
